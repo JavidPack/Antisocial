@@ -18,12 +18,12 @@ Mods: {
 
 				SocialArmor: {
 					Label: "[i:82] Armadura Antisocial"
-					Tooltip: Caso ativado, roupas sociais também terão efeito. Esteja ciente que ela possui problemas com alguns bônus de conjunto.
+					Tooltip: Caso ativado, armaduras sociais também terão efeito. Esteja ciente que ela possui problemas com alguns bônus de conjunto.
 				}
 
 				ModdedAccessorySlots: {
 					Label: "[i:AnkhShield] Espaços de Acessórios de Mods"
-					Tooltip: Caso ativado, acessórios sociais de espaços de acessórios adicionados por mods também se comportarão como espaços normais.
+					Tooltip: Caso ativado, acessórios sociais de espaços adicionados por mods também se comportarão como espaços normais.
 				}
 			}
 		}
